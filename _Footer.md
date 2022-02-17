@@ -1,0 +1,1 @@
+[119](https://www.wordproject.org/bibles/am/19/119.htm#0)
